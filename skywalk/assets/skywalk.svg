@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#182234"/>
+      <stop offset="1" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#f8fafc"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.31" r="0.42">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip"><rect x="24" y="24" width="464" height="464" rx="112"/></clipPath>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#bg)"/>
+  <g clip-path="url(#clip)">
+    <circle cx="399" cy="159" r="215" fill="url(#glow)"/>
+  </g>
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="none" stroke="#3f3f46" stroke-width="9"/>
+  <path d="M 362 153 C 325 118 214 114 168 163 C 123 212 168 256 256 256 C 344 256 398 300 358 351 C 318 403 199 398 153 355"
+        fill="none" stroke="url(#s)" stroke-width="59" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="403" cy="111" r="23" fill="#e0f2fe"/>
+</svg>
